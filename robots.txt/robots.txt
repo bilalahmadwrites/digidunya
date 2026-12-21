@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://digidunya.dpdns.org/sitemap.xml
